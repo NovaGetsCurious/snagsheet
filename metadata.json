@@ -1,0 +1,6 @@
+{
+  "name": "SnagSheet",
+  "description": "Private, local-first property inspection and snagging report builder with photo documentation and print-ready A4 and US Letter PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
